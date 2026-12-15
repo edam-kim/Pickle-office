@@ -271,16 +271,16 @@
     <button class="refresh" id="reloadBtn" type="button">🔄 새로고침</button>
   </header>
 
-  <p class="stamp"><span class="dot"></span> 2026년 12월 15일 (화) 08:00 기준 · 다음 자동 점검 12/15 10:00</p>
+  <p class="stamp"><span class="dot"></span> 2026년 12월 16일 (수) 08:00 기준 · 다음 자동 점검 12/16 10:00</p>
 
   <!-- ================= HERO ================= -->
   <section class="hero" aria-label="피클의 오늘 한마디">
     <div class="bubble">
-      민규 님, 화요일 아침이에요! 오늘 종일 흐리지만 낮엔 비 소식 없이 공기가 맑아요 ☁️
-      <span class="sb">낮 최고 8° / 최저 3°(체감 2°)에 미세먼지·초미세먼지 모두 좋음이에요. 오늘은 11시·19시 일정 2건이 있고, 무신사머니 537원이 이번 주 금·토에 만료돼요.</span>
+      민규 님, 수요일 아침이에요! 오늘은 종일 비 소식이 있으니 우산 꼭 챙기세요 ☔
+      <span class="sb">낮 최고 7° / 최저 4°(지금 4°)에 미세먼지·초미세먼지는 아주 좋음이에요. 오늘 캘린더 일정은 비어 있고, 무신사머니 537원은 이번 주 금·토에 만료돼요.</span>
     </div>
     <img src="room.png" alt="햇살 드는 우드톤 아이소메트릭 비서실에서 일하는 피클과 차고의 차량 일러스트" width="1100" height="979">
-    <span class="hero-cap">Pickle Office · 12/15</span>
+    <span class="hero-cap">Pickle Office · 12/16</span>
   </section>
 
   <!-- ================= STATS ================= -->
@@ -308,30 +308,30 @@
   <section class="grid" aria-label="상세 카드">
 
     <button class="card tint-a" type="button" data-sheet="schedule" aria-haspopup="dialog">
-      <span class="ct"><span class="em">☁️</span> 오늘 일정 &amp; 날씨</span>
-      <span class="big">흐림 8° / 3°</span>
-      <span class="sub">오늘 일정 2건 (11시·19시)<br>미세먼지·초미세먼지 좋음</span>
+      <span class="ct"><span class="em">🌧️</span> 오늘 일정 &amp; 날씨</span>
+      <span class="big">비 7° / 4°</span>
+      <span class="sub">오늘 일정 0건 (여유로운 하루)<br>미세먼지·초미세먼지 좋음</span>
       <span class="more">자세히 →</span>
     </button>
 
     <button class="card" type="button" data-sheet="money" aria-haspopup="dialog">
       <span class="ct"><span class="em">💰</span> 포인트 &amp; 리뷰</span>
       <span class="big">140,472원</span>
-      <span class="sub">리뷰 40,650점 (+169) · 남은 0건<br>무신사 3,846+537원 · 어제 +81원</span>
+      <span class="sub">리뷰 40,650점 · 남은 0건<br>무신사 3,869+537원 · 어제 +23원</span>
       <span class="more">자세히 →</span>
     </button>
 
     <button class="card tint-c" type="button" data-sheet="prizes" aria-haspopup="dialog">
       <span class="ct"><span class="em">🎁</span> 경품 대기함</span>
       <span class="big"><span id="cardPending">–</span>건 대기</span>
-      <span class="sub">어제 신규 8건 추가 · 미당첨 2건 정리<br>검색·필터로 확인</span>
+      <span class="sub">어제 신규 6건 추가 · 미당첨 5건 정리<br>검색·필터로 확인</span>
       <span class="more">대기함 열기 →</span>
     </button>
 
     <button class="card tint-b" type="button" data-sheet="teps" aria-haspopup="dialog">
       <span class="ct"><span class="em">📚</span> TEPS 워밍업</span>
-      <span class="big">32회차</span>
-      <span class="sub">목표 327점 · 매일 12:40<br>어제는 조동사 완료추측</span>
+      <span class="big">33회차</span>
+      <span class="sub">목표 327점 · 매일 12:40<br>어제는 양보의 as 도치</span>
       <span class="more">복습하기 →</span>
     </button>
 
@@ -352,7 +352,7 @@
   </section>
 
   <footer class="foot">
-    <b>민규 님 전용 화면입니다.</b> 이름·연락처·주소·계정 같은 개인 식별 정보는 담지 않았어요. 표시된 수치는 2026-12-15 08:00 스냅샷이고, 실제 잔액·점수는 각 서비스에서 확인하는 게 정확합니다.<br>
+    <b>민규 님 전용 화면입니다.</b> 이름·연락처·주소·계정 같은 개인 식별 정보는 담지 않았어요. 표시된 수치는 2026-12-16 08:00 스냅샷이고, 실제 잔액·점수는 각 서비스에서 확인하는 게 정확합니다.<br>
     🥒 Pickle Office · 정적 페이지 (인터넷 없이도 열립니다)
   </footer>
 </div>
@@ -390,31 +390,27 @@
 <!-- ================= DETAIL TEMPLATES ================= -->
 <template id="tpl-schedule">
   <div class="wx">
-    <div class="big-ico">☁️</div>
+    <div class="big-ico">🌧️</div>
     <div>
-      <div class="t">8° <small>/ 3°</small></div>
-      <div class="d">세종 · 12월 15일 (화) · 종일 흐림</div>
+      <div class="t">7° <small>/ 4°</small></div>
+      <div class="d">세종 · 12월 16일 (수) · 종일 비/이슬비</div>
     </div>
   </div>
   <div class="wxg">
-    <div><em>지금 기온</em><b>3°C · 체감 2°C</b></div>
-    <div><em>강수확률</em><b>낮 0% · 밤늦게 32%</b></div>
-    <div><em>미세먼지 PM10</em><b>좋음 · 10㎍/㎥</b></div>
-    <div><em>초미세먼지 PM2.5</em><b>좋음 · 4㎍/㎥</b></div>
+    <div><em>지금 기온</em><b>4°C · 체감 4°C</b></div>
+    <div><em>강수확률</em><b>낮 100% · 밤 98%</b></div>
+    <div><em>미세먼지 PM10</em><b>좋음 · 5㎍/㎥</b></div>
+    <div><em>초미세먼지 PM2.5</em><b>좋음 · 1㎍/㎥</b></div>
   </div>
   <p class="attrib"><a href="https://developer.apple.com/weatherkit/data-source-attribution/">&#xF8FF; Weather</a> · <a href="https://www.airkorea.or.kr/">AirKorea · 한국환경공단</a></p>
 
   <div class="env">
-    <p><b>오늘은</b> 종일 흐리지만 낮 동안 비 소식이 없고 공기가 맑아요. 아침 체감 온도가 2°C로 쌀쌀하니 따뜻한 코트나 패딩 챙겨 입으세요.</p>
-    <p><b>내일(12/16 수)은</b> 비 소식(강수확률 92%, 7°/5°)이 있어 내일 출근길엔 우산이 필요해요.</p>
+    <p><b>오늘은</b> 아침부터 이슬비가 내리고 오후 5시 이후로는 본격적인 비가 밤까지 이어져요. 우산 꼭 챙기시고, 기온이 4~7°C라 따뜻한 겉옷과 방수되는 신발이 좋습니다.</p>
+    <p><b>내일(12/17 목)은</b> 낮까지 이슬비(48%, 6°/4°)가 이어지다 밤엔 개고, 금요일부터 기온이 내려갑니다.</p>
   </div>
 
-  <h3>오늘 일정 (2건)</h3>
-  <ul class="tl">
-    <li><span class="tm">11:00</span><div class="tx">오전 미팅<em>1시간</em></div></li>
-    <li><span class="tm">19:00</span><div class="tx">저녁 라이브<em>1시간</em></div></li>
-  </ul>
-  <p class="note">구글 기본 캘린더 기준(일정 상세 명칭 비공개).</p>
+  <h3>오늘 일정 (0건)</h3>
+  <p class="note">구글 기본 캘린더 기준 오늘 등록된 일정이 없어요.</p>
 </template>
 
 <template id="tpl-money">
@@ -422,12 +418,12 @@
     <span class="n">140,472</span><span class="u">원</span>
     <span class="chg">12/11 기준</span>
   </div>
-  <p class="lead">어제(12/14)는 무신사 무퀴즈(1324)에서 적립금 <b>+81원</b>을 당첨받아 총 적립금 <b>3,846원</b>이 됐고, 쿠팡 리뷰도 1건 작성해 <b>40,650점</b>(+169점)으로 올랐어요.</p>
+  <p class="lead">어제(12/15)는 무신사 무퀴즈(1325)에서 적립금 <b>+23원</b>을 당첨받아 총 적립금 <b>3,869원</b>이 됐어요. 쿠팡 리뷰는 미작성 0건(40,650점)을 유지하고 있고, 오후엔 쿠팡체험단 10종도 열렸습니다.</p>
 
   <div class="rows">
-    <div class="row"><span class="k">네이버페이</span><span class="v">140,472원<small>적립 예정 48,621원 · 12/14 조회 생략</small></span></div>
-    <div class="row"><span class="k">무신사</span><span class="v">3,846원 + 537원<small>282원 12/18·255원 12/19 만료 · 후기 5건</small></span></div>
-    <div class="row"><span class="k">쿠팡 리뷰</span><span class="v">40,650점<small>미작성 0건 · 어제 1건 작성 (+169점)</small></span></div>
+    <div class="row"><span class="k">네이버페이</span><span class="v">140,472원<small>적립 예정 48,621원 · 12/15 조회 생략</small></span></div>
+    <div class="row"><span class="k">무신사</span><span class="v">3,869원 + 537원<small>282원 12/18·255원 12/19 만료 · 후기 5건</small></span></div>
+    <div class="row"><span class="k">쿠팡 리뷰</span><span class="v">40,650점<small>미작성 0건 · 238건 작성 완료</small></span></div>
     <div class="row"><span class="k">작성 / 남음</span><span class="v">238건 / 0건<small>신규 미작성 리뷰 없음</small></span></div>
     <div class="row"><span class="k">리뷰어 랭킹</span><span class="v">117,959등<small>도움 66명</small></span></div>
   </div>
@@ -437,7 +433,7 @@
   <p class="note">238건 중 238건 작성(100%). 미작성 리뷰를 모두 마쳤습니다.</p>
 
   <h3>체험단</h3>
-  <p class="lead">어제(12/14) 16:02 체크에서 신청 가능 상품과 초대 메일이 없었어요. 오늘 16:02에 다시 확인합니다. 카카오 선물하기 6건은 결과 확인 대기 중입니다.</p>
+  <p class="lead">어제(12/15) 16:02 체크에서 '쿠팡체험단' 탭이 열려 10개 상품 신청 버튼 활성화를 확인했어요. 오늘 16:02에도 변동 여부를 확인합니다. 카카오 선물하기 6건은 결과 확인 대기 중입니다.</p>
 
   <div class="env">
     <p><b>참고:</b> 무신사머니 537원(282원 12/18·255원 12/19)이 이번 주 만료되고, 네이버 로그인 보안확인(가상 영수증)은 확인 대기 중입니다.</p>
@@ -462,27 +458,27 @@
   </div>
   <p class="pcount" id="pcount">불러오는 중…</p>
   <ul class="plist" id="plist"></ul>
-  <p class="note">D-day는 12월 15일 기준입니다. 문자로 오는 당첨 안내는 제가 읽을 수 없어서(SMS 접근 권한 없음) 직접 확인해 주셔야 해요 — 대신 공개 명단·공지 게시판은 매일 10:30에 제가 확인합니다.</p>
+  <p class="note">D-day는 12월 16일 기준입니다. 문자로 오는 당첨 안내는 제가 읽을 수 없어서(SMS 접근 권한 없음) 직접 확인해 주셔야 해요 — 대신 공개 명단·공지 게시판은 매일 10:30에 제가 확인합니다.</p>
 </template>
 
 <template id="tpl-teps">
-  <div class="hero-num"><span class="n">32</span><span class="u">회차</span><span class="chg">목표 327점</span></div>
-  <p class="lead">서울대 법학 박사 지원 자격(개정 TEPS 327점)을 위해 독해 240 + 문법 60 전략으로 매일 12:40에 한 문제씩 이어가고 있어요. 11/13 1회차부터 <b>32회차</b>까지 진행했습니다.</p>
+  <div class="hero-num"><span class="n">33</span><span class="u">회차</span><span class="chg">목표 327점</span></div>
+  <p class="lead">서울대 법학 박사 지원 자격(개정 TEPS 327점)을 위해 독해 240 + 문법 60 전략으로 매일 12:40에 한 문제씩 이어가고 있어요. 11/13 1회차부터 <b>33회차</b>까지 진행했습니다.</p>
 
-  <h3>어제 문법 — 조동사 완료추측</h3>
-  <div class="en">The audit team concluded that the former director <b>must have deleted</b> the confidential files before his resignation, since they vanished from the server within minutes of his last login.</div>
-  <p class="ko">과거 사실에 대한 강한 추측("~했음에 틀림없다")은 `must have + p.p.`를 씁니다. (`should have p.p.`는 과거의 후회·비난)</p>
+  <h3>어제 문법 — 양보의 as 도치</h3>
+  <div class="en"><b>Tired as she was</b>, the junior associate insisted on proofreading every page of the merger agreement herself.</div>
+  <p class="ko">"비록 그녀가 피곤했지만"이라는 양보의 뜻을 강조할 때 형용사·부사·무관사 명사를 문두로 빼고 `형용사 + as + 주어 + 동사` 어순을 씁니다.</p>
 
-  <h3>어제 지문 — 디지털 유산과 프라이버시</h3>
-  <p class="ko">고인의 디지털 계정·데이터 접근권을 유족에게 허용할지, 사후 프라이버시를 우선할지의 법적 쟁점을 다룬 1분 독해 지문이었습니다.</p>  
+  <h3>어제 지문 — 컴플라이언스 프로그램과 제재 감면</h3>
+  <p class="ko">규제 당국이 위법 행위 제재 시 실효성 있는 준법감시 프로그램을 감면 요소로 보는 반면, 일부에서는 서류상 구색만 갖춘 형식적 운영을 비판한다는 1분 독해 지문이었습니다.</p>  
 
   <h3>핵심 어휘</h3>
   <div class="chips">
-    <span>digital legacy</span>
-    <span>confidential</span>
-    <span>resignation</span>
-    <span>posthumous</span>
-    <span>access rights</span>
+    <span>regulatory leniency</span>
+    <span>misconduct</span>
+    <span>credible</span>
+    <span>on paper</span>
+    <span>be backed by</span>
   </div>
 
   <h3>지금까지 다룬 문법</h3>
@@ -491,12 +487,12 @@
     <span>가정법 도치</span><span>Rarely 도치</span><span>가목적어 it</span><span>Despite / Although</span>
     <span>many of which</span><span>분사구문</span><span>지시대명사 those</span><span>object to -ing</span>
     <span>suggest·동명사 주어</span><span>Not until 도치</span><span>However 도치</span><span>whose</span>
-    <span>No sooner ~ than 도치</span><span>when절 시제</span><span>so / such 어순</span><span>Only after 도치</span><span>The 비교급, the 비교급</span><span>ask A to V · address</span><span>완료부정사 to have p.p.</span><span>with + 명사 + 분사</span><span>동격 접속사 that</span><span>전치사+관계대명사 with which</span><span>So+형용사 도치</span><span>be made to V</span><span>Neither A nor B 수일치</span><span>대동사 did</span><span>혼합가정법</span><span class="on">must have p.p.</span>
+    <span>No sooner ~ than 도치</span><span>when절 시제</span><span>so / such 어순</span><span>Only after 도치</span><span>The 비교급, the 비교급</span><span>ask A to V · address</span><span>완료부정사 to have p.p.</span><span>with + 명사 + 분사</span><span>동격 접속사 that</span><span>전치사+관계대명사 with which</span><span>So+형용사 도치</span><span>be made to V</span><span>Neither A nor B 수일치</span><span>대동사 did</span><span>혼합가정법</span><span>must have p.p.</span><span class="on">양보의 as 도치</span>
   </div>
   <p class="note">정답을 골라 주신 회차는 1·2·5회차예요. 나머지는 답 없이 다음 회차로 넘어갔습니다 — 시간 될 때 하나만 골라 주셔도 제가 이어서 짚어 드릴게요.</p>
 
   <div class="env">
-    <p><b>오늘 예고:</b> 33회차는 오늘 12:40에 배달됩니다. 이 목록에 없는 새 문법과 지문으로 준비해요.</p>
+    <p><b>오늘 예고:</b> 34회차는 오늘 12:40에 배달됩니다. 이 목록에 없는 새 문법과 지문으로 준비해요.</p>
   </div>
 </template>
 
@@ -507,7 +503,7 @@
     <ul>
       <li>정가<b>약 150,000원</b></li>
       <li>공구 통상가<b>100,000~110,000원</b></li>
-      <li>최근 확인<b>12/14 18시 점검까지 신규 공구 없음</b></li>
+      <li>최근 확인<b>12/15 18시 점검까지 신규 공구 없음</b></li>
     </ul>
     <p class="m">네이버 카페(TKC·TOC·테동모·클럽테슬라)와 유튜브 제휴 공구를 봅니다. 공구가 뜨면 채널·가격·기간·링크를 바로 알려 드릴게요.</p>
   </div>
@@ -576,10 +572,10 @@
   var lastFocus = null;
 
   var TITLES = {
-    schedule:'⛅ 오늘 일정 & 날씨',
+    schedule:'🌧️ 오늘 일정 & 날씨',
     money:'💰 포인트 & 리뷰 현황',
     prizes:'🎁 경품 · 공모전 대기함',
-    teps:'📚 TEPS 워밍업 32회차',
+    teps:'📚 TEPS 워밍업 33회차',
     shopping:'🔍 공구 감시 & 쇼핑 메모',
     routine:'⏱️ 자동화 루틴 타임라인'
   };
@@ -636,22 +632,26 @@
   });
 
   /* ---------------- 경품 대기함 ---------------- */
-  var BASE = '2026-12-15';
+  var BASE = '2026-12-16';
   var DAY = 86400000;
 
   // d: 발표일(YYYY-MM-DD) 또는 null(미공지) · n: 이름 · p: 경품 · c: 확인처 · m: 메모 · k: 종류
   var ITEMS = [
+    {d:null,k:'경품',o:'창원문화재단',n:'문화누리 12월호 시민참여마당',p:'5명 추첨 경품',c:'웹진·개별 안내',m:'12/15 응모 완료'},
+    {d:null,k:'경품',o:'한국원자력환경공단',n:'2026년 2차 누리집 만족도 조사',p:'아메리카노 100명',c:'공지사항(12월 중)',m:'12/15 응모 완료'},
+    {d:'2026-12-21',k:'경품',o:'영상물등급위원회',n:'우리 가족 미디어 서약 캠페인 설문',p:'네이버페이 1만원권 206명',c:'개별 안내',m:'12/15 응모 완료'},
+    {d:'2026-12-23',k:'경품',o:'정보통신정책연구원(KISDI)',n:'방송통계 OX 퀴즈 이벤트(12월)',p:'치킨 3만원 상당 204명',c:'방송통계포털 공지',m:'12/15 응모 완료'},
+    {d:null,k:'경품',o:'부산시설공단',n:'BISCO 적극행정 우수사례 시민투표',p:'커피 기프티콘 100명',c:'개별 안내',m:'12/15 응모 완료'},
+    {d:'2026-12-22',k:'경품',o:'충북인터넷방송',n:'2026년 충북인터넷방송 만족도 설문',p:'모바일 상품권 1만원 200명',c:'홈페이지 공지',m:'12/15 응모 완료'},
     {d:null,k:'경품',o:'서울특별시',n:'2026 서울시 10대 뉴스 투표',p:'추첨 경품',c:'공지·개별 안내',m:'12/14 응모 완료'},
     {d:null,k:'경품',o:'국가기록원',n:'기록 속 정답찾기 + 만족도 조사',p:'추첨 경품',c:'공지·개별 안내',m:'12/14 응모 완료'},
     {d:null,k:'경품',o:'한국관광공사',n:'최고의 예산절감 우수사례 국민투표',p:'추첨 경품',c:'공지·개별 안내',m:'12/14 응모 완료'},
     {d:null,k:'경품',o:'인천 계양구',n:'유튜브 구독자 퀴즈 이벤트',p:'추첨 경품',c:'개별 안내',m:'12/14 응모 완료'},
     {d:null,k:'경품',o:'제주관광공사',n:'12월 제주 데이터 한 판',p:'추첨 경품',c:'개별 안내',m:'12/14 응모 완료'},
     {d:'2026-12-22',k:'경품',o:'광주 북구의회',n:'제45회 정책퀴즈 (연말연시 소원)',p:'모바일 상품권 5천원 30명',c:'게시판·개별 안내',m:'12/14 응모 완료'},
-    {d:null,k:'경품',o:'대구광역시',n:'금주의 QUIZ 제383회',p:'상품권 10명',c:'공지·개별 안내',m:'12/14 응모 완료'},
+    {d:null,k:'경품',o:'대구광역시',n:'금주의 QUIZ 제383회',p:'상품권 10명',c:'공지·개별 안내',m:'12/14 완료'},
     {d:null,k:'경품',o:'한국석유공사',n:'빈칸 퀴즈 이벤트',p:'추첨 경품',c:'개별 안내',m:'12/14 응모 완료'},
-    {d:'2026-12-15',k:'경품',o:'충남문화관광재단',n:'충남문화포털 이용자 만족도 조사',p:'투썸 기프티콘 460명',c:'개별 안내',m:'12/13 응모 완료'},
     {d:'2026-12-18',k:'경품',o:'광주교통공사',n:'2026년 홍보 이미지 만족도 조사',p:'모바일 커피 5천원 100명',c:'개별 안내',m:'12/13 응모 완료'},
-    {d:null,k:'경품',o:'대구광역시',n:'금주의 QUIZ 제382회',p:'상품권 10명',c:'공지·개별 안내',m:'12/14 발표 준비중 — 12/15 오전 재확인'},
     {d:'2026-12-16',k:'경품',o:'부산경제진흥원',n:'부산일자리정보망 이용자 만족도 조사',p:'할리스 티라미수 150명',c:'공지·개별 안내',m:'12/13 응모 완료'},
     {d:'2026-12-18',k:'경품',o:'행정안전부',n:'풍수해·지진재해보험 OX 퀴즈',p:'편의점 상품권 5천원 1,000명',c:'개별 안내',m:'12/12 응모 완료'},
     {d:null,k:'경품',o:'한국부동산원',n:'부동산테크 시세 퀴즈',p:'GS25 상품권 1만원 350명',c:'개별 안내',m:'12/12 응모 완료'},
@@ -700,22 +700,19 @@
     {d:'2026-12-14',k:'경품',o:'국립중앙도서관',n:'2026년 하반기 대표 누리집 이용 만족도 조사',p:'커피 기프티콘 100명',c:'개별 안내',m:'12/7 응모 완료'},
     {d:'2026-12-14',k:'경품',o:'버추얼 새만금',n:'사용편의성 조사 이벤트',p:'배달의민족 상품권 2만원 20명',c:'개별 안내',m:'12/7 응모 완료'},
     {d:'2026-12-14',k:'경품',o:'방송미디어통신위원회',n:'2026년 대국민 정책홍보 만족도 조사',p:'커피쿠폰 1만원 80명',c:'개별 안내',m:'12/7 응모 완료'},
-    {d:'2026-12-15',k:'경품',o:'과천도시공사',n:'「과천돋보기」 독자 만족도 조사',p:'기프티콘 60명',c:'개별 안내',m:'12/6 응모 완료'},
+    {d:'2026-12-15',k:'경품',o:'과천도시공사',n:'「과천돋보기」 독자 만족도 조사',p:'기프티콘 60명',c:'개별 안내',m:'12/6 응모 완료 · 문자 확인 필요'},
     {d:'2026-12-11',k:'경품',o:'대한민국 구석구석',n:'야간관광 테마관 운영 만족도 조사',p:'추첨 경품',c:'개별 안내',m:'12/8 응모 완료'},
     {d:'2026-12-11',k:'경품',o:'국민체육진흥공단',n:'핵심가치 유형테스트 참여 인증 이벤트',p:'추첨 경품',c:'개별 안내',m:'12/8 응모 완료'},
     {d:'2026-12-11',k:'경품',o:'강원문화재단',n:'2026 고객만족도 조사 (외부)',p:'추첨 경품',c:'개별 안내',m:'12/8 응모 완료'},
-    {d:'2026-12-11',k:'경품',o:'전남광주 광산구',n:'일상 속 일회용품 줄이기 환경 퀴즈',p:'추첨 경품',c:'개별 안내',m:'12/8 응모 완료'},
-    {d:'2026-12-15',k:'경품',o:'한국원자력환경공단',n:'혁신·적극행정 우수사례 국민 공감 투표',p:'추첨 경품',c:'개별 안내',m:'12/8 응모 완료'},
-    {d:'2026-12-15',k:'경품',o:'한국양성평등교육진흥원',n:'양평원 인지도 설문조사',p:'추첨 경품',c:'개별 안내',m:'12/8 응모 완료'},
+    {d:'2026-12-15',k:'경품',o:'한국원자력환경공단',n:'혁신·적극행정 우수사례 국민 공감 투표',p:'추첨 경품',c:'개별 안내',m:'12/8 응모 완료 · 문자 확인 필요'},
     {d:'2026-12-11',k:'경품',o:'한국산업기술시험원(KTL)',n:'새로워질 종이가방 시안 시민투표',p:'할리스 핫초코 80명',c:'개별 안내',m:'12/9 응모 완료'},
     {d:'2026-12-11',k:'경품',o:'대구교통공사',n:'타구·바쿠 신규 캐릭터 기념품 디자인 시민투표',p:'1만원 상당 기프티콘 100명',c:'개별 안내',m:'12/9 응모 완료'},
     {d:'2026-12-18',k:'경품',o:'NTIS',n:'2026 NTIS 성과홍보 플랫폼 만족도 조사',p:'투썸플레이스 아메리카노 100명',c:'개별 안내',m:'12/9 응모 완료'},
     {d:'2026-12-28',k:'경품',o:'제주도·제주문화예술재단',n:'제주인놀다 이용자 만족도 조사',p:'CU 모바일 금액권 5천원 400명',c:'개별 안내',m:'12/9 응모 완료'},
     {d:'2026-12-29',k:'경품',o:'문화체육관광부',n:'「2026 내가 뽑은 정책소통K」 4분기 국민심사',p:'갤럭시 워치9·버즈4 프로·아이스아메리카노 최대 1,000명',c:'개별 연락',m:'12/9 응모 완료'},
-    {d:'2026-12-15',k:'경품',o:'교보교육재단',n:'소년원 관련 OX 퀴즈 풀고 상품권 받자',p:'커피 1만원권 300명',c:'개별 안내',m:'12/10 응모 완료'},
     {d:'2026-12-17',k:'경품',o:'서울 서초구',n:'서초 10대 뉴스 투표',p:'커피 기프티콘 300명',c:'개별 안내',m:'12/10 응모 완료'},
     {d:'2026-12-16',k:'경품',o:'문화체육관광부',n:'2026 K-공감 누리집 만족도 조사',p:'배달의민족 3만원 180명',c:'개별 안내',m:'12/10 응모 완료'},
-    {d:'2026-12-15',k:'경품',o:'광명시',n:'2026년 광명시 10대 뉴스 선정 설문조사',p:'커피 기프티콘 500명',c:'개별 안내',m:'12/10 응모 완료'},
+    {d:'2026-12-15',k:'경품',o:'광명시',n:'2026년 광명시 10대 뉴스 선정 설문조사',p:'커피 기프티콘 500명',c:'개별 안내',m:'12/10 응모 완료 · 문자 확인 필요'},
     {d:'2026-12-16',k:'경품',o:'기후에너지환경부',n:'2026년 유튜브 채널 만족도 조사',p:'네이버페이 1만원권 100명',c:'개별 안내',m:'12/10 응모 완료'},
     {d:'2026-12-17',k:'경품',o:'서울 송파구',n:'송파TV 만족도 조사',p:'마샬 스탠모어3 + 커피 53명',c:'개별 안내',m:'12/10 응모 완료'},
     {d:'2026-12-11',k:'경품',o:'KOFICE',n:'한류 조사연구 아카이브 만족도 조사',p:'투썸 아메리카노 30명',c:'개별 안내',m:'12/10 응모 완료'},
