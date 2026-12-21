@@ -271,16 +271,16 @@
     <button class="refresh" id="reloadBtn" type="button">🔄 새로고침</button>
   </header>
 
-  <p class="stamp"><span class="dot"></span> 2026년 12월 21일 (월) 08:00 기준 · 다음 자동 점검 12/21 10:00</p>
+  <p class="stamp"><span class="dot"></span> 2026년 12월 22일 (화) 08:00 기준 · 다음 자동 점검 12/22 10:00</p>
 
   <!-- ================= HERO ================= -->
   <section class="hero" aria-label="피클의 오늘 한마디">
     <div class="bubble">
-      민규 님, 월요일 아침이에요! 오늘은 맑지만 출근길 공기가 꽤 차가워요 ☀️
-      <span class="sb">최고 4° / 최저 -6°(지금 -6°·체감 -5°)에 미세먼지·초미세먼지는 보통이에요. 오늘 캘린더 일정은 비어 있고, 12:40 텝스 39회차·15:30 웹 경품 32회차·16:02 체험단 체크가 차례로 돌아가요.</span>
+      민규 님, 화요일 아침이에요! 어제보다 아침 추위가 조금 누그러졌어요 ☁️
+      <span class="sb">최고 6° / 최저 -2°(지금 -2°·체감 -1°)에 비 소식은 없고 미세먼지·초미세먼지는 보통이에요. 오늘은 11시 약속부터 오후 병원 2곳·청주 시공까지 바쁜 하루라 동선과 루틴 같이 챙길게요.</span>
     </div>
     <img src="room.png" alt="햇살 드는 우드톤 아이소메트릭 비서실에서 일하는 피클과 차고의 차량 일러스트" width="1100" height="979">
-    <span class="hero-cap">Pickle Office · 12/21</span>
+    <span class="hero-cap">Pickle Office · 12/22</span>
   </section>
 
   <!-- ================= STATS ================= -->
@@ -308,30 +308,30 @@
   <section class="grid" aria-label="상세 카드">
 
     <button class="card tint-a" type="button" data-sheet="schedule" aria-haspopup="dialog">
-      <span class="ct"><span class="em">☀️</span> 오늘 일정 &amp; 날씨</span>
-      <span class="big">대체로 맑음 4° / -6°</span>
-      <span class="sub">오늘 등록된 일정 없음<br>미세먼지·초미세먼지 보통</span>
+      <span class="ct"><span class="em">☁️</span> 오늘 일정 &amp; 날씨</span>
+      <span class="big">구름 많음 6° / -2°</span>
+      <span class="sub">일정 6건 · 오전 약속~청주 시공<br>미세먼지·초미세먼지 보통</span>
       <span class="more">자세히 →</span>
     </button>
 
     <button class="card" type="button" data-sheet="money" aria-haspopup="dialog">
       <span class="ct"><span class="em">💰</span> 포인트 &amp; 리뷰</span>
       <span class="big">171,686원</span>
-      <span class="sub">리뷰 40,650점 · 남은 4건<br>무신사 4,148원 · 어제 +18원</span>
+      <span class="sub">리뷰 40,650점 · 남은 5건<br>무신사 4,161원 · 어제 +65원</span>
       <span class="more">자세히 →</span>
     </button>
 
     <button class="card tint-c" type="button" data-sheet="prizes" aria-haspopup="dialog">
       <span class="ct"><span class="em">🎁</span> 경품 대기함</span>
       <span class="big"><span id="cardPending">–</span>건 대기</span>
-      <span class="sub">오늘(12/21) 발표 예정 3건<br>검색·필터로 확인</span>
+      <span class="sub">오늘(12/22) 발표 예정 2건<br>검색·필터로 확인</span>
       <span class="more">대기함 열기 →</span>
     </button>
 
     <button class="card tint-b" type="button" data-sheet="teps" aria-haspopup="dialog">
       <span class="ct"><span class="em">📚</span> TEPS 워밍업</span>
-      <span class="big">38회차</span>
-      <span class="sub">목표 327점 · 매일 12:40<br>어제는 be used to -ing</span>
+      <span class="big">39회차</span>
+      <span class="sub">목표 327점 · 매일 12:40<br>어제는 by the time ~ had p.p.</span>
       <span class="more">복습하기 →</span>
     </button>
 
@@ -352,7 +352,7 @@
   </section>
 
   <footer class="foot">
-    <b>민규 님 전용 화면입니다.</b> 이름·연락처·주소·계정 같은 개인 식별 정보는 담지 않았어요. 표시된 수치는 2026-12-21 08:00 스냅샷이고, 실제 잔액·점수는 각 서비스에서 확인하는 게 정확합니다.<br>
+    <b>민규 님 전용 화면입니다.</b> 이름·연락처·주소·계정 같은 개인 식별 정보는 담지 않았어요. 표시된 수치는 2026-12-22 08:00 스냅샷이고, 실제 잔액·점수는 각 서비스에서 확인하는 게 정확합니다.<br>
     🥒 Pickle Office · 정적 페이지 (인터넷 없이도 열립니다)
   </footer>
 </div>
@@ -390,53 +390,61 @@
 <!-- ================= DETAIL TEMPLATES ================= -->
 <template id="tpl-schedule">
   <div class="wx">
-    <div class="big-ico">☀️</div>
+    <div class="big-ico">☁️</div>
     <div>
-      <div class="t">4° <small>/ -6°</small></div>
-      <div class="d">세종 · 12월 21일 (월) · 대체로 맑음</div>
+      <div class="t">6° <small>/ -2°</small></div>
+      <div class="d">세종 · 12월 22일 (화) · 구름 많음</div>
     </div>
   </div>
   <div class="wxg">
-    <div><em>지금 기온</em><b>-6°C · 체감 -5°C</b></div>
+    <div><em>지금 기온</em><b>-2°C · 체감 -1°C</b></div>
     <div><em>강수확률</em><b>낮 0% · 밤 0%</b></div>
-    <div><em>미세먼지 PM10</em><b>보통 · 36㎍/㎥</b></div>
-    <div><em>초미세먼지 PM2.5</em><b>보통 · 27㎍/㎥</b></div>
+    <div><em>미세먼지 PM10</em><b>보통 · 37㎍/㎥</b></div>
+    <div><em>초미세먼지 PM2.5</em><b>보통 · 25㎍/㎥</b></div>
   </div>
   <p class="attrib"><a href="https://developer.apple.com/weatherkit/data-source-attribution/">&#xF8FF; Weather</a> · <a href="https://www.airkorea.or.kr/">AirKorea · 한국환경공단</a></p>
 
   <div class="env">
-    <p><b>오늘은</b> 비 소식 없이 맑고 오후부터 구름이 조금 낍니다. 출근길 -6°C로 춥고 낮에도 4°C라 두꺼운 코트나 패딩에 목도리·장갑 챙기면 딱 좋아요. 일교차가 10°라 얇은 이너 겹쳐 입기를 추천합니다.</p>
-    <p><b>내일(12/22 화)은</b> 구름 많음에 최고 6°/최저 -2°C로 추위가 조금 누그러집니다.</p>
+    <p><b>오늘은</b> 비 소식 없이 구름이 많고 어제보다 아침 추위가 조금 덜해요. 그래도 해 지고 청주에서 나올 때쯤 4°C 안팎이라 따뜻한 외투와 얇은 이너 겹쳐 입기를 추천합니다.</p>
+    <p><b>청주 오후 날씨는</b> 구름 조금 · 최고 6°/최저 -1°C, 미세먼지 좋음(26㎍/㎥) · 초미세먼지 보통(24㎍/㎥)이에요.</p>
+    <p><b>내일(12/23 수)은</b> 흐림에 최고 8°/최저 0°C로 더 포근해집니다.</p>
   </div>
 
-  <h3>오늘 일정</h3>
-  <p class="note">오늘 캘린더에 등록된 일정이 없어요. 월요일 루틴은 10:00부터 차례대로 챙길게요.</p>
+  <h3>오늘 일정 (6건)</h3>
+  <ul class="tl">
+    <li><span class="tm">11:00</span><div class="tx">오전 약속</div></li>
+    <li><span class="tm">13:30</span><div class="tx">조퇴 · 퇴근</div></li>
+    <li><span class="tm">14:00</span><div class="tx">내과 진료 <em>세종</em></div></li>
+    <li><span class="tm">14:25</span><div class="tx">안과 진료 <em>산동제 주의</em></div></li>
+    <li><span class="tm">16:05</span><div class="tx">카페 들르기 <em>선택</em></div></li>
+    <li><span class="tm">17:00</span><div class="tx">차량 룸미러 블랙박스 설치 <em>청주 · 약 3시간</em></div></li>
+  </ul>
 </template>
 
 <template id="tpl-money">
   <div class="hero-num">
     <span class="n">171,686</span><span class="u">원</span>
-    <span class="chg">12/20 기준</span>
+    <span class="chg">12/21 기준</span>
   </div>
-  <p class="lead">어제(12/20)도 네이버페이 로그인이 풀려 가상 영수증 보안확인에 막혀 적립이 없었고(사흘 연속), 무신사 무퀴즈(1331)에서는 <b>+18원</b>에 당첨돼 총 적립금 <b>4,148원</b>이 됐어요. 쿠팡 미작성 리뷰는 1건 늘어 4건입니다.</p>
+  <p class="lead">어제(12/21)도 네이버페이 로그인이 풀려 가상 영수증 보안확인에 막혀 적립이 없었고(나흘 연속), 무신사 무퀴즈(1332)에서는 <b>+65원</b>에 당첨돼 총 적립금 <b>4,161원</b>이 됐어요. 쿠팡 미작성 리뷰는 1건 더 늘어 5건입니다.</p>
 
   <div class="rows">
-    <div class="row"><span class="k">네이버페이</span><span class="v">171,686원<small>적립 예정 19,807원 · 12/18~20 보안확인 차단(0원)</small></span></div>
-    <div class="row"><span class="k">무신사</span><span class="v">4,148원<small>무신사머니 0원(255원 12/20 소멸) · 후기 4건</small></span></div>
-    <div class="row"><span class="k">쿠팡 리뷰</span><span class="v">40,650점<small>미작성 4건 · 238건 작성 완료</small></span></div>
-    <div class="row"><span class="k">작성 / 남음</span><span class="v">238건 / 4건<small>자일리톨·샐러드·스트링치즈·병풀토너 대기</small></span></div>
+    <div class="row"><span class="k">네이버페이</span><span class="v">171,686원<small>적립 예정 19,807원 · 12/18~21 보안확인 차단(0원)</small></span></div>
+    <div class="row"><span class="k">무신사</span><span class="v">4,161원<small>무신사머니 0원 · 소멸 예정 448원 · 후기 4건</small></span></div>
+    <div class="row"><span class="k">쿠팡 리뷰</span><span class="v">40,650점<small>미작성 5건 · 238건 작성 완료</small></span></div>
+    <div class="row"><span class="k">작성 / 남음</span><span class="v">238건 / 5건<small>자일리톨·샐러드·치즈·토너·프로틴칩 대기</small></span></div>
     <div class="row"><span class="k">리뷰어 랭킹</span><span class="v">118,455등<small>도움 66명</small></span></div>
   </div>
 
   <h3>쿠팡 리뷰 진행</h3>
-  <div class="bar"><i style="width:98.3%"></i></div>
-  <p class="note">242건 중 238건 작성(98.3%). '오리온 더자일리톨 츄잉껌', '곰곰 데일리 샐러드 채소', '사푸토 스트링 치즈 라이트', '원씽 병풀 추출물 토너' 4건이 별점·한 마디 대기로 보류 중입니다.</p>
+  <div class="bar"><i style="width:97.9%"></i></div>
+  <p class="note">243건 중 238건 작성(97.9%). '오리온 더자일리톨 츄잉껌', '곰곰 데일리 샐러드 채소', '사푸토 스트링 치즈 라이트', '원씽 병풀 추출물 토너', '퀘스트뉴트리션 프로틴 칩' 5건이 별점·한 마디 대기로 보류 중입니다.</p>
 
   <h3>체험단</h3>
-  <p class="lead">금요일(12/18) 16:03 체크 기준, 지난 기수가 종료돼 체험단 탭과 신청 가능 상품이 0건입니다. 카카오 선물하기 6건은 결과 확인 대기 중입니다.</p>
+  <p class="lead">어제(12/21) 16:04 체크 기준, 체험단 탭 미노출 및 신청 가능 상품이 0건입니다. 카카오 선물하기 6건은 결과 확인 대기 중입니다.</p>
 
   <div class="env">
-    <p><b>참고:</b> 무신사머니 255원은 12/20 00:00 소멸됐습니다. 오늘(12/21) 평일 쿠팡 체험단 체크가 16:02에 다시 돕니다.</p>
+    <p><b>참고:</b> 무신사 작성 가능 후기 4건은 최대 3,500원 상당입니다. 오늘(12/22) 평일 쿠팡 체험단 체크가 16:02에 돕니다.</p>
   </div>
 </template>
 
@@ -458,27 +466,27 @@
   </div>
   <p class="pcount" id="pcount">불러오는 중…</p>
   <ul class="plist" id="plist"></ul>
-  <p class="note">D-day는 12월 21일 기준입니다. 문자로 오는 당첨 안내는 제가 읽을 수 없어서(SMS 접근 권한 없음) 직접 확인해 주셔야 해요 — 대신 공개 명단·공지 게시판은 매일 10:30에 제가 확인합니다.</p>
+  <p class="note">D-day는 12월 22일 기준입니다. 문자로 오는 당첨 안내는 제가 읽을 수 없어서(SMS 접근 권한 없음) 직접 확인해 주셔야 해요 — 대신 공개 명단·공지 게시판은 매일 10:30에 제가 확인합니다.</p>
 </template>
 
 <template id="tpl-teps">
-  <div class="hero-num"><span class="n">38</span><span class="u">회차</span><span class="chg">목표 327점</span></div>
-  <p class="lead">서울대 법학 박사 지원 자격(개정 TEPS 327점)을 위해 독해 240 + 문법 60 전략으로 매일 12:40에 한 문제씩 이어가고 있어요. 11/13 1회차부터 <b>38회차</b>까지 진행했습니다.</p>
+  <div class="hero-num"><span class="n">39</span><span class="u">회차</span><span class="chg">목표 327점</span></div>
+  <p class="lead">서울대 법학 박사 지원 자격(개정 TEPS 327점)을 위해 독해 240 + 문법 60 전략으로 매일 12:40에 한 문제씩 이어가고 있어요. 11/13 1회차부터 <b>39회차</b>까지 진행했습니다.</p>
 
-  <h3>어제 문법 — be used to -ing</h3>
-  <div class="en">After relocating to a smaller coastal town, Mina gradually became used to <b>running</b> errands on foot instead of driving everywhere.</div>
-  <p class="ko">'used to + 동사원형(과거 습관)'과 달리 'be/become used to + 동명사/명사(~에 익숙하다)' 구문에서는 to가 전치사라 뒤에 -ing가 와야 합니다.</p>
+  <h3>어제 문법 — By the time ~, had p.p.</h3>
+  <div class="en">By the time the investigative team arrived at the warehouse, the suspects <b>had destroyed</b> most of the printed invoices.</div>
+  <p class="ko">'by the time + 과거시제(~할 때쯤)'가 기준 시점을 잡을 때, 그보다 앞서 이미 끝난 동작에는 과거완료(had p.p.)를 씁니다.</p>
 
-  <h3>어제 지문 — 15분 도시</h3>
-  <p class="ko">주거지에서 도보·자전거 15분 이내에 일상 시설을 배치해 교통 혼잡을 줄이고 보행 친화적인 지역 공동체를 키우려는 도시계획 개념(15-Minute City)을 다룬 1분 독해 지문이었습니다.</p>
+  <h3>어제 지문 — 수리할 권리 (Right to Repair)</h3>
+  <p class="ko">제조사가 소비자와 사설 수리업체의 부품·설명서 접근을 제한해 기기 폐기를 부추기는 문제를 짚고, 수리 접근성을 높여야 한다는 논의(Right to Repair)를 다룬 1분 독해 지문이었습니다.</p>
 
   <h3>핵심 어휘</h3>
   <div class="chips">
-    <span>relocate</span>
-    <span>congestion</span>
-    <span>foster</span>
-    <span>pedestrian</span>
-    <span>accessibility</span>
+    <span>restrict A from -ing</span>
+    <span>discard</span>
+    <span>salvageable</span>
+    <span>level the playing field</span>
+    <span>curb</span>
   </div>
 
   <h3>지금까지 다룬 문법</h3>
@@ -487,12 +495,12 @@
     <span>가정법 도치</span><span>Rarely 도치</span><span>가목적어 it</span><span>Despite / Although</span>
     <span>many of which</span><span>분사구문</span><span>지시대명사 those</span><span>object to -ing</span>
     <span>suggest·동명사 주어</span><span>Not until 도치</span><span>However 도치</span><span>whose</span>
-    <span>No sooner ~ than 도치</span><span>when절 시제</span><span>so / such 어순</span><span>Only after 도치</span><span>The 비교급, the 비교급</span><span>ask A to V · address</span><span>완료부정사 to have p.p.</span><span>with + 명사 + 분사</span><span>동격 접속사 that</span><span>전치사+관계대명사 with which</span><span>So+형용사 도치</span><span>be made to V</span><span>Neither A nor B 수일치</span><span>대동사 did</span><span>혼합가정법</span><span>must have p.p.</span><span>양보의 as 도치</span><span>수동태 불가 consist of</span><span>Not only 도치</span><span>It is high time 가정법</span><span>시간 부사절 시제</span><span class="on">be used to -ing</span>
+    <span>No sooner ~ than 도치</span><span>when절 시제</span><span>so / such 어순</span><span>Only after 도치</span><span>The 비교급, the 비교급</span><span>ask A to V · address</span><span>완료부정사 to have p.p.</span><span>with + 명사 + 분사</span><span>동격 접속사 that</span><span>전치사+관계대명사 with which</span><span>So+형용사 도치</span><span>be made to V</span><span>Neither A nor B 수일치</span><span>대동사 did</span><span>혼합가정법</span><span>must have p.p.</span><span>양보의 as 도치</span><span>수동태 불가 consist of</span><span>Not only 도치</span><span>It is high time 가정법</span><span>시간 부사절 시제</span><span>be used to -ing</span><span class="on">by the time ~ had p.p.</span>
   </div>
   <p class="note">정답을 골라 주신 회차는 1·2·5회차예요. 나머지는 답 없이 다음 회차로 넘어갔습니다 — 시간 될 때 하나만 골라 주셔도 제가 이어서 짚어 드릴게요.</p>
 
   <div class="env">
-    <p><b>오늘 예고:</b> 39회차는 오늘 12:40에 배달됩니다. 이 목록에 없는 새 문법과 지문으로 준비해요.</p>
+    <p><b>오늘 예고:</b> 40회차는 오늘 12:40에 배달됩니다. 이 목록에 없는 새 문법과 지문으로 준비해요.</p>
   </div>
 </template>
 
@@ -503,7 +511,7 @@
     <ul>
       <li>정가<b>약 150,000원</b></li>
       <li>공구 통상가<b>100,000~110,000원</b></li>
-      <li>최근 확인<b>12/20 18시 점검까지 신규 공구 없음</b></li>
+      <li>최근 확인<b>12/21 18시 점검까지 신규 공구 없음</b></li>
     </ul>
     <p class="m">네이버 카페(TKC·TOC·테동모·클럽테슬라)와 유튜브 제휴 공구를 봅니다. 공구가 뜨면 채널·가격·기간·링크를 바로 알려 드릴게요.</p>
   </div>
@@ -572,10 +580,10 @@
   var lastFocus = null;
 
   var TITLES = {
-    schedule:'☀️ 오늘 일정 & 날씨',
+    schedule:'☁️ 오늘 일정 & 날씨',
     money:'💰 포인트 & 리뷰 현황',
     prizes:'🎁 경품 · 공모전 대기함',
-    teps:'📚 TEPS 워밍업 38회차',
+    teps:'📚 TEPS 워밍업 39회차',
     shopping:'🔍 공구 감시 & 쇼핑 메모',
     routine:'⏱️ 자동화 루틴 타임라인'
   };
@@ -632,11 +640,16 @@
   });
 
   /* ---------------- 경품 대기함 ---------------- */
-  var BASE = '2026-12-21';
+  var BASE = '2026-12-22';
   var DAY = 86400000;
 
   // d: 발표일(YYYY-MM-DD) 또는 null(미공지) · n: 이름 · p: 경품 · c: 확인처 · m: 메모 · k: 종류
   var ITEMS = [
+    {d:null,k:'경품',o:'부산항만공사',n:'2026년 부산항만공사 홈페이지 만족도 조사',p:'모바일 커피쿠폰 20명',c:'개별 안내',m:'12/21 응모 완료'},
+    {d:'2026-12-28',k:'경품',o:'대구광역시',n:'금주의 QUIZ 제384회',p:'모바일 상품권 10명',c:'개별 문자',m:'12/21 응모 완료'},
+    {d:'2026-12-23',k:'경품',o:'경기도농수산진흥원',n:'2026년 10대 사업 선정 및 2027년 사업 수요조사',p:'메가MGC커피 아메리카노 50명',c:'개별 안내',m:'12/21 응모 완료'},
+    {d:null,k:'경품',o:'교육부',n:'행복한교육 2026년 겨울호 빈칸 퀴즈',p:'모바일 상품권 추첨',c:'개별 연락',m:'12/21 응모 완료'},
+    {d:null,k:'경품',o:'한국농어촌공사',n:'<흙사랑 물사랑> 11+12월호 퀴즈 이벤트',p:'배달의민족 5만원 2명 · 투썸 5천원 20명',c:'개별 안내',m:'12/21 응모 완료'},
     {d:'2026-12-24',k:'경품',o:'행정안전부',n:'2026 지진안전 누리집 12월 퀴즈 EVENT!',p:'모바일 상품권 5천원 30명',c:'지진안전 누리집 공지',m:'12/19 응모 완료'},
     {d:null,k:'경품',o:'안성시',n:'2026년 안성을 빛낸 10대 뉴스 투표',p:'네이버페이 1만원 100명',c:'개별 안내',m:'12/18 응모 완료'},
     {d:null,k:'경품',o:'한국서점연합회',n:'[서점ON] 2026 서비스 이용자 만족도 조사',p:'다이소 상품권 5천원 100명',c:'개별 안내',m:'12/18 응모 완료'},
@@ -658,7 +671,6 @@
     {d:null,k:'경품',o:'산업통상부',n:'월간 [통상] 12월 퀴즈 EVENT',p:'커피 기프티콘 매월 10명',c:'개별 안내',m:'12/17 응모 완료'},
     {d:'2026-12-29',k:'경품',o:'전북특별자치도의회 (유튜브)',n:'제13대 구독자 이벤트',p:'네이버페이 10만·배민 5만·커피 1만(29명)',c:'영상·채널 공지·개별 연락',m:'12/16 댓글 참여 완료'},
     {d:null,k:'경품',o:'대전시설관리공단',n:'2026 경영 우수사례 온라인 시민 투표',p:'모바일 기프티콘 40명',c:'개별 안내',m:'12/16 응모 완료'},
-    {d:'2026-12-21',k:'경품',o:'인천교통공사',n:'ITC 굿즈 공모전 온라인 시민투표',p:'커피 기프티콘 1만원 50명',c:'개별 안내',m:'12/16 응모 완료'},
     {d:null,k:'경품',o:'국민연금공단',n:"'온에어' 새 단장 기념 초성 퀴즈",p:'다이소 5천원 60명',c:'개별 안내',m:'12/16 응모 완료'},
     {d:'2026-12-17',k:'경품',o:'대구시마을공동체만들기지원센터',n:'웹진 달팽이 95호 독자퀴즈',p:'커피 쿠폰 15명',c:'개별 안내',m:'12/16 응모 완료'},
     {d:null,k:'경품',o:'경기도의회',n:'홈페이지 만족도 설문조사',p:'커피 기프티콘 100명',c:'개별 안내',m:'12/16 응모 완료'},
@@ -680,7 +692,6 @@
     {d:'2026-12-22',k:'경품',o:'광주 북구의회',n:'제45회 정책퀴즈 (연말연시 소원)',p:'모바일 상품권 5천원 30명',c:'게시판·개별 안내',m:'12/14 응모 완료'},
     {d:null,k:'경품',o:'대구광역시',n:'금주의 QUIZ 제383회',p:'상품권 10명',c:'공지·개별 안내',m:'12/14 완료'},
     {d:null,k:'경품',o:'한국석유공사',n:'빈칸 퀴즈 이벤트',p:'추첨 경품',c:'개별 안내',m:'12/14 응모 완료'},
-    {d:'2026-12-16',k:'경품',o:'부산경제진흥원',n:'부산일자리정보망 이용자 만족도 조사',p:'할리스 티라미수 150명',c:'공지·개별 안내',m:'12/13 응모 완료'},
     {d:'2026-12-18',k:'경품',o:'행정안전부',n:'풍수해·지진재해보험 OX 퀴즈',p:'편의점 상품권 5천원 1,000명',c:'개별 안내',m:'12/12 응모 완료'},
     {d:null,k:'경품',o:'한국부동산원',n:'부동산테크 시세 퀴즈',p:'GS25 상품권 1만원 350명',c:'개별 안내',m:'12/12 응모 완료'},
     {d:null,k:'경품',o:'안양시',n:'2026년 시민이 뽑은 안양시 10대 뉴스',p:'메가커피 기프티콘 50명',c:'개별 안내',m:'12/12 응모 완료'},
